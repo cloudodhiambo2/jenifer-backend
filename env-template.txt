@@ -1,0 +1,17 @@
+# Jennifer Backend Environment Variables Template
+# 
+# INSTRUCTIONS:
+# 1. Copy this file and rename it to .env (remove .txt extension)
+# 2. Replace all placeholder values with your actual values
+# 3. Never commit .env to version control (it's in .gitignore)
+
+# Polar API Access Token (configured)
+POLAR_ACCESS_TOKEN=polar_oat_06C4glHpizw8STjEE4UTuNI3DPKBH0WScLeaL1jl0sx
+
+# Success URL (configured)
+# This is where users will be redirected after successful payment
+SUCCESS_URL=https://buy.polar.sh/polar_cl_ASxHTSkOBj3xOtItHoXDDtKHfTcDVkwPqXmR82V6QhV
+
+# Optional: Server port (defaults to 3000 if not set)
+PORT=3000
+
